@@ -14,14 +14,9 @@
 
 ## 核心特性 / Key Features
 
-```mermaid
-flowchart LR
-    A["音视频 / B站链接 / MIDI"] --> B["AI 高精度钢琴扒谱\n(ByteDance F1=96.77%)"]
-    B --> C["矢量高清五线谱 PDF\n(music21 + Verovio)"]
-    B --> D["多音色 / 合奏编配引擎\n(FluidSynth + FFmpeg)"]
-    D --> E["母带音频\nMP3 320k / FLAC / WAV"]
-    D --> F["1080p60 写实 88 键视频\n(H.264 + AAC-LC 手机全兼容)"]
-```
+<p align="center">
+  <img src="assets/architecture.png" alt="orangepyt-music 全流程架构图：AI 高精度钢琴扒谱 -> 矢量五线谱 PDF / 多音色合奏引擎 -> 母带音频 & 1080p60 写实 88 键视频" width="100%" />
+</p>
 
 1. **AI 高精度钢琴转录 (`transcribe`)**
    - 内置字节跳动高精度钢琴转录模型（`Note F1 = 96.77%`、`Pedal F1 = 91.86%`），毫秒级保留真实触键力度与延音踏板；
