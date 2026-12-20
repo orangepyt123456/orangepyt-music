@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+
+# Large binary models, SoundFonts, and generated media (downloaded via `orangepyt-music setup`)
+models/
+soundfonts/
+bin/
+outputs/
+work/
+tmp/
+*.pth
+*.pt
+*.ckpt
+*.sf2
+*.sf3
+*.sfz
+*.tar.xz
+*.zip
+*.wav
+*.flac
+*.mp3
+*.m4a
+*.mp4
+*.mkv
+*.mov
+*.pdf
+*.svg
+*.musicxml
+*.mid
+*.midi
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

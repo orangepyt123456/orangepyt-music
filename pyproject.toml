@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orangepyt-music"
+version = "1.0.0"
+description = "End-to-end AI piano transcription, vector sheet music engraving, multi-piano / multi-instrument / ensemble studio rendering, and 1080p60 photorealistic piano waterfall video generation."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "orangepyt123456"}
+]
+keywords = [
+    "piano-transcription",
+    "sheet-music",
+    "verovio",
+    "fluidsynth",
+    "soundfont",
+    "piano-waterfall",
+    "midi",
+    "music-ai",
+    "ensemble",
+]
+dependencies = [
+    "numpy>=1.24",
+    "mido>=1.3.0",
+    "soundfile>=0.12.1",
+    "Pillow>=10.0.0",
+    "requests>=2.31.0",
+    "PyYAML>=6.0",
+    "music21>=9.1.0",
+    "verovio>=4.0.0",
+    "svglib>=1.5.1",
+    "reportlab>=4.0.0",
+]
+
+[project.optional-dependencies]
+transcribe = [
+    "torch>=2.0.0",
+    "torchlibrosa>=0.1.0",
+    "piano-transcription-inference>=0.0.5",
+    "librosa>=0.10.0",
+]
+dev = [
+    "pytest>=7.4.0",
+]
+
+[project.scripts]
+orangepyt-music = "orangepyt_music.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["orangepyt_music*"]

@@ -1,0 +1,40 @@
+# Default configuration for orangepyt-music
+# Leave paths empty to auto-discover from environment variables, PATH, or ./models & ./soundfonts.
+
+paths:
+  ffmpeg: ""
+  fluidsynth: ""
+  bytedance_checkpoint: ""
+  soundfonts_dir: "./soundfonts"
+  models_dir: "./models"
+  output_dir: "./outputs"
+
+transcription:
+  device: "cpu"          # "cpu" or "cuda"
+  min_duration_sec: 0.04
+  min_velocity: 26
+  drop_octave_ghosts: true
+
+score:
+  bars_per_system: 4
+  systems_per_page: 4
+  systems_on_page1: 3
+  split_midi: 60         # Middle C (C4) grand-staff split
+
+audio:
+  sample_rate: 48000
+  mp3_bitrate: "320k"
+  target_lufs: -14.0
+  true_peak_db: -1.0
+  default_instrument: "yamaha_c5"
+
+video:
+  width: 1920
+  height: 1080
+  fps: 60
+  scroll_speed: 295.0
+  audio_offset_sec: 0.014
+  workers: 6
+  crf: 18
+  preset: "medium"
+  audio_bitrate: "256k"
