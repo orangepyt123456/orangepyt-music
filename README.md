@@ -4,6 +4,12 @@
 
 *End-to-end open-source studio pipeline: AI High-Resolution Piano Transcription → A4 Vector Sheet Music PDF → Multi-Style Piano / Multi-Instrument / Multi-Track Ensemble Audio Mastering → 1080p60 Photorealistic 3D Piano Waterfall Video.*
 
+<p align="center">
+  <img src="assets/demo_nitingdedao.png" alt="orangepyt-music 1080p60 Yamaha C5 写实钢琴动态瀑布流实拍效果图 — 《你听得到》" width="100%" />
+  <br />
+  <sub><em>实拍成片帧：《你听得到》（Yamaha C5 写实 3D 88 键键盘 · 黑檀木琴盖实时镜面反射 · 1080p60 音画毫秒级对齐）</em></sub>
+</p>
+
 ---
 
 ## 核心特性 / Key Features
